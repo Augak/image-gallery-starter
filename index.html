@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A lightweight, accessible image gallery starter.">
+  <meta name="theme-color" content="#f7f7f4">
+  <title>Image Gallery Starter</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="./" aria-label="Image Gallery Starter home">Gallery<span>.</span></a>
+    <span class="header-note">A simple starting point</span>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">IMAGE COLLECTION</p>
+      <h1 id="page-title">A place for your pictures.</h1>
+      <p class="lede">Choose images from this device to preview a clean, responsive gallery. Files stay in this browser session.</p>
+      <div class="actions">
+        <label class="button primary" for="image-input">Choose images</label>
+        <input id="image-input" type="file" accept="image/*" multiple hidden>
+        <button id="clear-button" class="button secondary" type="button" disabled>Clear gallery</button>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite">No images selected yet.</p>
+    </section>
+    <section class="gallery-section" aria-label="Your images">
+      <div class="gallery-toolbar">
+        <h2>Your collection <span id="count">0</span></h2>
+        <input id="search" type="search" placeholder="Search filenames" aria-label="Search filenames" disabled>
+      </div>
+      <div id="gallery" class="gallery" aria-live="polite">
+        <div class="empty"><strong>Your gallery is empty</strong><p>Select a few images to see them here.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer>Local preview only · No uploads · No account required</footer>
+</body>
+</html>
