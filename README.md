@@ -38,3 +38,23 @@ Images are held in browser memory for the current page session only. Refreshing 
 ## Maintainer
 
 Kastine Augak
+
+---
+
+## Starter guide
+
+![Image Gallery Starter — browser canvas mark](docs/image-gallery-starter-mark.svg)
+
+This is a minimal static starting point, not a finished hosted gallery or durable photo library.
+
+### Source-backed stack
+
+- `index.html` supplies the interface and browser file picker; `styles.css` supplies the layout.
+- `app.js` uses plain JavaScript, browser `File` objects, and object URLs. The repo has no framework, package manifest, dependencies, or build step.
+- Selected files live in an in-memory array for the active page session. They are not uploaded or written to IndexedDB; refresh or close the page and they are cleared.
+
+### Extend safely
+
+Use the local server instructions above. If adding persistence or remote storage, state clearly where images are stored and how users can remove them. Preserve keyboard access for file selection, per-image removal, and clearing the session.
+
+No screenshot is included because the repository has no verified product screenshot.
